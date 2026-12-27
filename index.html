@@ -2,28 +2,234 @@
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#090c16"><title>GameVault 2.0</title>
+<meta name="theme-color" content="#07111f"><title>GameVault 2.7 — Future Creator Workspace</title>
 <style>
 :root{--bg:#090c16;--side:#0d1220;--panel:#111a2b;--panel2:#172238;--line:#25334d;--txt:#edf2ff;--muted:#91a0bd;--purple:#9674ff;--blue:#5c9cff;--cyan:#54d9e8;--green:#57d9a0;--orange:#ffbd69;--red:#ff718b;--r:17px}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -15%,#292052 0,transparent 35%),var(--bg);color:var(--txt);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}.shell{min-height:100vh;display:grid;grid-template-columns:246px 1fr}.sidebar{background:#0b1020eF;border-right:1px solid var(--line);padding:22px 14px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:11px;padding:0 9px 26px}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#a17bff,#4c9dff);display:grid;place-items:center;font-size:22px;box-shadow:0 7px 25px #8965ff44}.brand b{font-size:17px;letter-spacing:.3px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.6px}.navlabel{font-size:10px;letter-spacing:1.5px;color:#687895;font-weight:800;padding:12px 12px 7px}.nav{display:grid;gap:5px}.nav button{background:transparent;border:1px solid transparent;text-align:left;padding:11px 12px;border-radius:11px;color:#aab7d2;display:flex;align-items:center;gap:11px}.nav button .ico{width:20px;text-align:center;font-size:16px}.nav button.active,.nav button:hover{background:#1a2140;border-color:#343b65;color:white}.nav button.active{box-shadow:inset 3px 0 var(--purple)}.sidebottom{margin-top:auto;border:1px solid var(--line);border-radius:14px;padding:13px;background:#11182a}.sidebottom b{font-size:12px}.sidebottom p{font-size:11px;color:var(--muted);margin:5px 0 0}.main{min-width:0;padding:24px clamp(16px,3vw,38px) 60px;max-width:1600px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.crumb{color:var(--muted);font-size:12px}.topbar h1{font-size:25px;margin:3px 0 0;letter-spacing:-.6px}.topright{display:flex;align-items:center;gap:9px}.avatar{height:37px;width:37px;border-radius:12px;background:linear-gradient(135deg,#352b69,#1b6c82);display:grid;place-items:center;font-weight:800}.btn{border:1px solid var(--line);background:#172238;color:var(--txt);border-radius:11px;padding:9px 13px;font-weight:650}.btn:hover{border-color:#6e62bb}.btn.primary{border:0;background:linear-gradient(120deg,#8b68f7,#4d8ff3);box-shadow:0 6px 20px #775cf533}.btn.ghost{background:transparent}.btn.danger{color:#ff9aaa}.btn.sm{padding:6px 9px;font-size:12px}.mobilemenu{display:none}.page{display:none}.page.active{display:block}.welcome{padding:25px 26px;border:1px solid #494079;border-radius:22px;background:linear-gradient(115deg,#251d43,#142039 72%);position:relative;overflow:hidden;margin-bottom:18px}.welcome:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-65px;top:-115px;border:1px solid #a48aff33;box-shadow:0 0 0 28px #a48aff0b,0 0 0 58px #a48aff09}.eyebrow{font-size:10px;color:var(--cyan);font-weight:850;letter-spacing:1.8px}.welcome h2{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:7px 0}.welcome p{color:#b6c4df;max-width:560px;margin:0 0 16px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 22px}.stat,.panel,.project,.task,.idea{background:linear-gradient(145deg,#141e32,#101829);border:1px solid var(--line);border-radius:var(--r)}.stat{padding:15px}.stathead{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.stat strong{font-size:27px;display:block;margin-top:8px}.stat .trend{color:var(--green);font-size:10px}.layout2{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}.panel{padding:17px;min-width:0}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.panelhead h3{margin:0;font-size:15px}.muted{color:var(--muted)}.tiny{font-size:11px}.projectlist{display:grid;gap:10px}.project{padding:14px;background:#121b2d}.projecttop{display:flex;justify-content:space-between;gap:12px}.projectname{font-weight:750}.projectdesc{font-size:12px;color:var(--muted);margin:4px 0 10px}.tagrow{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:10px;padding:3px 8px;border-radius:30px;background:#282747;color:#c7b9ff;border:1px solid #494071}.tag.green{background:#15372e;color:#8ce5b7;border-color:#285d4a}.tag.orange{background:#3a2a1c;color:#ffd18c;border-color:#684a2d}.progress{height:6px;background:#27334b;border-radius:9px;overflow:hidden;margin-top:11px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#9b75ff,#55b9ee);border-radius:9px}.tasklist{display:grid;gap:9px}.taskrow{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:12px;background:#121b2d;border:1px solid #202e47}.taskrow input{accent-color:#9271ff;margin-top:4px}.taskrow.done .tasktitle{text-decoration:line-through;color:#71809e}.tasktitle{font-weight:650;font-size:12px}.taskmeta{font-size:10px;color:var(--muted)}.sectionintro{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:5px 0 17px}.sectionintro h2{margin:0;font-size:22px}.sectionintro p{margin:4px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.field{background:#0b1220;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:10px 11px;outline:none;width:100%;min-width:0}.field:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9674ff20}.search{flex:1;min-width:180px}.toolbar select{width:auto;min-width:130px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.projectcard{padding:16px;background:linear-gradient(145deg,#151f34,#101829);border:1px solid var(--line);border-radius:16px}.projectcard h3{margin:0 0 4px;font-size:16px}.projectcard p{color:var(--muted);font-size:12px;min-height:36px}.cardfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:13px;padding-top:11px;border-top:1px solid var(--line)}.empty{border:1px dashed #3b4968;padding:35px 15px;text-align:center;border-radius:16px;color:var(--muted)}.empty b{display:block;color:var(--txt);font-size:15px;margin-bottom:5px}.studioGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.tooltile{padding:17px;background:linear-gradient(145deg,#17233a,#111a2b);border:1px solid var(--line);border-radius:16px}.tooltile .bigico{font-size:25px}.tooltile h3{font-size:15px;margin:7px 0 3px}.tooltile p{font-size:12px;color:var(--muted);margin:0 0 12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.group label{display:block;color:#aebbd5;font-size:11px;margin:0 0 5px}.group{min-width:0}.full{grid-column:1/-1}textarea.field{min-height:100px;resize:vertical}.output{white-space:pre-wrap;background:#090f1d;border:1px solid #293754;padding:14px;border-radius:12px;color:#d9e2f9;font-size:12px;margin-top:12px;overflow-wrap:anywhere}.imagegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:11px}.imageitem{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#131d30}.imageitem img{width:100%;height:130px;object-fit:cover;display:block;background:#0a1020}.imageitem div{padding:9px;font-size:11px;display:flex;justify-content:space-between;gap:6px}.progresswrap{display:flex;align-items:center;gap:9px}.progresswrap .progress{flex:1;margin:0}.modal{border:1px solid #3c4968;border-radius:19px;background:#111a2b;color:var(--txt);width:min(590px,calc(100% - 22px));padding:0;box-shadow:0 25px 100px #000b}.modal::backdrop{background:#030510c9;backdrop-filter:blur(5px)}.modalbody{padding:19px}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.modalhead h3{margin:0}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.mobileNav{display:none}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#202d4a;border:1px solid #53658b;border-radius:12px;padding:10px 15px;z-index:10;display:none;box-shadow:0 8px 30px #0008}.divider{height:1px;background:var(--line);margin:14px 0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -15%,#292052 0,transparent 35%),var(--bg);color:var(--txt);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}.shell{min-height:100vh;display:grid;grid-template-columns:246px 1fr}.sidebar{background:#0b1020eF;border-right:1px solid var(--line);padding:22px 14px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:11px;padding:0 9px 26px}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#a17bff,#4c9dff);display:grid;place-items:center;font-size:22px;box-shadow:0 7px 25px #8965ff44}.brand b{font-size:17px;letter-spacing:.3px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.6px}.navlabel{font-size:10px;letter-spacing:1.5px;color:#687895;font-weight:800;padding:12px 12px 7px}.nav{display:grid;gap:5px}.nav button{background:transparent;border:1px solid transparent;text-align:left;padding:11px 12px;border-radius:11px;color:#aab7d2;display:flex;align-items:center;gap:11px}.nav button .ico{width:20px;text-align:center;font-size:16px}.nav button.active,.nav button:hover{background:#1a2140;border-color:#343b65;color:white}.nav button.active{box-shadow:inset 3px 0 var(--purple)}.sidebottom{margin-top:auto;border:1px solid var(--line);border-radius:14px;padding:13px;background:#11182a}.sidebottom b{font-size:12px}.sidebottom p{font-size:11px;color:var(--muted);margin:5px 0 0}.main{min-width:0;padding:24px clamp(16px,3vw,38px) 60px;max-width:1600px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.crumb{color:var(--muted);font-size:12px}.topbar h1{font-size:25px;margin:3px 0 0;letter-spacing:-.6px}.topright{display:flex;align-items:center;gap:9px}.avatar{height:37px;width:37px;border-radius:12px;background:linear-gradient(135deg,#352b69,#1b6c82);display:grid;place-items:center;font-weight:800}.btn{border:1px solid var(--line);background:#172238;color:var(--txt);border-radius:11px;padding:9px 13px;font-weight:650}.btn:hover{border-color:#6e62bb}.btn.primary{border:0;background:linear-gradient(120deg,#8b68f7,#4d8ff3);box-shadow:0 6px 20px #775cf533}.btn.ghost{background:transparent}.btn.danger{color:#ff9aaa}.btn.sm{padding:6px 9px;font-size:12px}.mobilemenu{display:none}.page{display:none}.page.active{display:block}.welcome{padding:25px 26px;border:1px solid #494079;border-radius:22px;background:linear-gradient(115deg,#251d43,#142039 72%);position:relative;overflow:hidden;margin-bottom:18px}.welcome:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-65px;top:-115px;border:1px solid #a48aff33;box-shadow:0 0 0 28px #a48aff0b,0 0 0 58px #a48aff09}.eyebrow{font-size:10px;color:var(--cyan);font-weight:850;letter-spacing:1.8px}.welcome h2{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:7px 0}.welcome p{color:#b6c4df;max-width:560px;margin:0 0 16px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 22px}.stat,.panel,.project,.task,.idea{background:linear-gradient(145deg,#141e32,#101829);border:1px solid var(--line);border-radius:var(--r)}.stat{padding:15px}.stathead{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.stat strong{font-size:27px;display:block;margin-top:8px}.stat .trend{color:var(--green);font-size:10px}.layout2{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}.panel{padding:17px;min-width:0}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.panelhead h3{margin:0;font-size:15px}.muted{color:var(--muted)}.tiny{font-size:11px}.projectlist{display:grid;gap:10px}.project{padding:14px;background:#121b2d}.projecttop{display:flex;justify-content:space-between;gap:12px}.projectname{font-weight:750}.projectdesc{font-size:12px;color:var(--muted);margin:4px 0 10px}.tagrow{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:10px;padding:3px 8px;border-radius:30px;background:#282747;color:#c7b9ff;border:1px solid #494071}.tag.green{background:#15372e;color:#8ce5b7;border-color:#285d4a}.tag.orange{background:#3a2a1c;color:#ffd18c;border-color:#684a2d}.progress{height:6px;background:#27334b;border-radius:9px;overflow:hidden;margin-top:11px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#9b75ff,#55b9ee);border-radius:9px}.tasklist{display:grid;gap:9px}.taskrow{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:12px;background:#121b2d;border:1px solid #202e47}.taskrow input{accent-color:#9271ff;margin-top:4px}.taskrow.done .tasktitle{text-decoration:line-through;color:#71809e}.tasktitle{font-weight:650;font-size:12px}.taskmeta{font-size:10px;color:var(--muted)}.sectionintro{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:5px 0 17px}.sectionintro h2{margin:0;font-size:22px}.sectionintro p{margin:4px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.field{background:#0b1220;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:10px 11px;outline:none;width:100%;min-width:0}.field:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9674ff20}.search{flex:1;min-width:180px}.toolbar select{width:auto;min-width:130px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.projectcard{padding:16px;background:linear-gradient(145deg,#151f34,#101829);border:1px solid var(--line);border-radius:16px}.projectcard h3{margin:0 0 4px;font-size:16px}.projectcard p{color:var(--muted);font-size:12px;min-height:36px}.cardfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:13px;padding-top:11px;border-top:1px solid var(--line)}.empty{border:1px dashed #3b4968;padding:35px 15px;text-align:center;border-radius:16px;color:var(--muted)}.empty b{display:block;color:var(--txt);font-size:15px;margin-bottom:5px}.studioGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.tooltile{padding:17px;background:linear-gradient(145deg,#17233a,#111a2b);border:1px solid var(--line);border-radius:16px}.tooltile .bigico{font-size:25px}.tooltile h3{font-size:15px;margin:7px 0 3px}.tooltile p{font-size:12px;color:var(--muted);margin:0 0 12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.group label{display:block;color:#aebbd5;font-size:11px;margin:0 0 5px}.group{min-width:0}.full{grid-column:1/-1}textarea.field{min-height:100px;resize:vertical}.output{white-space:pre-wrap;background:#090f1d;border:1px solid #293754;padding:14px;border-radius:12px;color:#d9e2f9;font-size:12px;margin-top:12px;overflow-wrap:anywhere}.imagegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:11px}.imageitem{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#131d30}.imageitem img{width:100%;height:130px;object-fit:cover;display:block;background:#0a1020}.imageitem div{padding:9px;font-size:11px;display:flex;justify-content:space-between;gap:6px}.progresswrap{display:flex;align-items:center;gap:9px}.progresswrap .progress{flex:1;margin:0}.modal{border:1px solid #3c4968;border-radius:19px;background:#111a2b;color:var(--txt);width:min(590px,calc(100% - 22px));padding:0;box-shadow:0 25px 100px #000b}.modal::backdrop{background:#030510c9;backdrop-filter:blur(5px)}.modalbody{padding:19px}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.modalhead h3{margin:0}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.mobileNav{display:none}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#202d4a;border:1px solid #53658b;border-radius:12px;padding:10px 15px;z-index:10;display:none;box-shadow:0 8px 30px #0008}.divider{height:1px;background:var(--line);margin:14px 0}.mapgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;max-width:560px;margin:12px auto}.mapcell{aspect-ratio:1;border:1px solid #35435e;background:#0b1220;border-radius:6px;font-size:clamp(12px,3vw,22px);display:grid;place-items:center;padding:0}.mapcell:active{transform:scale(.94)}.record{padding:14px;border:1px solid var(--line);background:#121b2d;border-radius:13px}.record h3{margin:5px 0;font-size:15px}.record p{color:var(--muted);font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}.record .toolbar{margin-bottom:0}
 @media(max-width:850px){.shell{grid-template-columns:1fr}.sidebar{display:none}.main{padding:17px 16px 90px}.mobileNav{display:flex;position:fixed;z-index:8;bottom:0;left:0;right:0;padding:7px 5px calc(7px + env(safe-area-inset-bottom));background:#0c1222f5;border-top:1px solid var(--line);justify-content:space-around;backdrop-filter:blur(15px)}.mobileNav button{background:none;border:0;color:#91a0bd;font-size:9px;display:grid;justify-items:center;gap:2px;min-width:0;padding:3px 5px}.mobileNav button span{font-size:18px}.mobileNav button.active{color:#c3aaff}.topbar{margin-bottom:17px}.mobilemenu{display:inline-flex}.stats{grid-template-columns:repeat(2,1fr)}.layout2{grid-template-columns:1fr}}
 @media(max-width:540px){.topbar h1{font-size:22px}.topright .btn{font-size:11px;padding:8px}.welcome{padding:20px}.welcome:after{right:-135px}.studioGrid{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.toolbar select{flex:1}.cards{grid-template-columns:1fr}.stat strong{font-size:24px}.sectionintro{align-items:flex-start;flex-direction:column}}
+
+
+/* GameVault 2.3 — visual refinement: restrained studio aesthetic */
+:root{--bg:#111411;--side:#151a16;--panel:#1a211b;--panel2:#222b23;--line:#303b31;--txt:#edf1e9;--muted:#a0aa9c;--purple:#9aa98b;--blue:#8da8a0;--cyan:#a9b9a2;--green:#9fbd91;--orange:#d5b17b;--red:#d78c83;--r:14px}
+body{background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.005em}
+.sidebar{background:#151a16;border-right-color:#303a30}
+.brandmark{background:#29352b;box-shadow:none;border:1px solid #425143;border-radius:12px}
+.brand b{letter-spacing:-.3px}.brand small{letter-spacing:1.25px;color:#9da99a}
+.nav button{color:#b2bcb0;border-radius:9px}.nav button.active,.nav button:hover{background:#263128;border-color:#3a493b}.nav button.active{box-shadow:inset 3px 0 #a6b99b}
+.sidebottom{background:#1b231c;border-color:#344034}
+.main{padding-top:27px}.topbar h1{font-size:24px;letter-spacing:-.8px;font-weight:720}
+.welcome{background:#202a22;border:1px solid #3b493d;border-radius:17px;box-shadow:none}.welcome:after{border-color:#a9b99a22;box-shadow:0 0 0 28px #a9b99a08,0 0 0 58px #a9b99a05}.eyebrow{color:#b5c5a7;letter-spacing:1.45px}
+.stat,.panel,.project,.task,.idea,.projectcard,.tooltile,.record{background:#1a211b;border-color:#303c31;box-shadow:none;border-radius:14px}
+.stat strong{font-weight:680;letter-spacing:-1px}.project{background:#1d261f}.projectcard{background:#1b241d}.tooltile{background:#1c261e}
+.btn{background:#242e25;border-color:#3a463b;border-radius:9px}.btn:hover{border-color:#82947d;background:#2a362b}.btn.primary{background:#a5b798;color:#172017;box-shadow:none;font-weight:750}.btn.primary:hover{background:#b7c8a9}.btn.danger{color:#e6a19a}
+.field{background:#121813;border-color:#354136;border-radius:9px}.field:focus{border-color:#91a887;box-shadow:0 0 0 3px #91a8871c}
+.tag{background:#2b3329;color:#c5d2ba;border-color:#465342}.tag.green{background:#253629;color:#b8d3ad;border-color:#465c45}.tag.orange{background:#382f23;color:#e3c69b;border-color:#5c4a32}
+.progress{background:#303a31}.progress span{background:#9eaf91}.taskrow{background:#1c251e;border-color:#303c31}.output{background:#121813;border-color:#354136;color:#dce5d8}
+.empty{border-color:#465347}.modal{background:#1a211b;border-color:#435044}.modal::backdrop{background:#050805c9}.mobileNav{background:#151b16f5;border-top-color:#303b31}.mobileNav button.active{color:#c3d2b7}.avatar{background:#303d31;color:#dce8d5}
+.sectionintro h2{letter-spacing:-.5px}.sectionintro p{color:#a5afa1}.panelhead h3{letter-spacing:-.15px}
+#page-ai iframe{background:#f7f7f4}#page-ai .panel{border-radius:14px}
+@media(max-width:850px){.main{padding-top:15px}.welcome{padding:21px}.mobileNav{box-shadow:0 -8px 24px #0002}}
+
+
+
+/* GameVault 2.4 — interface tecnológica / engineering workspace */
+:root{
+ --bg:#070b12;--side:#0a111c;--panel:#0e1926;--panel2:#132235;
+ --line:#1d3448;--txt:#e8f2fb;--muted:#8298aa;--purple:#5a9cff;
+ --blue:#398bff;--cyan:#45d7e8;--green:#57d6ad;--orange:#e7b66f;--red:#f07883;
+ --r:13px
+}
+html{background:var(--bg);scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 82% -18%,#12304a 0,transparent 34%),linear-gradient(180deg,#080e17,#070b12 58%);color:var(--txt);letter-spacing:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16;background-image:linear-gradient(#29445b 1px,transparent 1px),linear-gradient(90deg,#29445b 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 82%)}
+.shell{grid-template-columns:252px minmax(0,1fr)}
+.sidebar{background:rgba(8,15,25,.94);border-right:1px solid #1c3448;backdrop-filter:blur(18px);padding:24px 15px}
+.brand{padding-bottom:29px}.brandmark{background:linear-gradient(145deg,#173b59,#102538);border:1px solid #286080;border-radius:12px;color:#75e8f2;box-shadow:inset 0 0 18px #3bc9e51a,0 0 24px #1688ba18}
+.brand b{font-size:16px;letter-spacing:.2px}.brand small{color:#6e8ca3;letter-spacing:1.7px}
+.navlabel{color:#52728b;font-size:9px;letter-spacing:2px}.nav{gap:4px}.nav button{color:#91a7ba;border-radius:9px;padding:10px 11px;font-size:12px;transition:background .18s,border-color .18s,color .18s}.nav button .ico{color:#6e94ad}.nav button.active,.nav button:hover{background:linear-gradient(90deg,#12304a,#102236);border-color:#24516d;color:#e9f8ff}.nav button.active{box-shadow:inset 2px 0 #48d5e7,0 5px 18px #0002}.nav button.active .ico{color:#5ce2ee}
+.sidebottom{background:linear-gradient(145deg,#102235,#0d1926);border-color:#21445c}.sidebottom b{color:#c8e5f4}.sidebottom p{color:#809caf}
+.main{padding-top:25px}.topbar{padding-bottom:15px;border-bottom:1px solid #172b3b;margin-bottom:23px}.crumb{color:#5c8098;font-size:10px;letter-spacing:1.7px;font-weight:750}.topbar h1{font-size:25px;font-weight:730;letter-spacing:-.9px}.avatar{background:linear-gradient(145deg,#17496b,#10273b);border:1px solid #286487;color:#8cecf1;border-radius:11px}
+.btn{background:#122235;border:1px solid #25445c;border-radius:9px;color:#cfe2ef;transition:all .18s}.btn:hover{background:#17314a;border-color:#39728f}.btn.primary{background:linear-gradient(110deg,#167da5,#2366b5);border:1px solid #3295bd;color:#f2fcff;box-shadow:0 5px 18px #087ca52b}.btn.primary:hover{background:linear-gradient(110deg,#2099bd,#2d78ce);box-shadow:0 7px 22px #087ca544}.btn.ghost{background:transparent;border-color:#1d394d}.btn.danger{color:#ff9da7}
+.welcome{background:linear-gradient(112deg,rgba(13,42,63,.98),rgba(12,27,44,.96) 62%,rgba(13,35,52,.94));border:1px solid #24516a;border-radius:16px;padding:28px;box-shadow:inset 0 1px #ffffff08;isolation:isolate}.welcome:before{content:"SYSTEM / CREATOR SPACE";position:absolute;right:25px;bottom:20px;color:#5a8298;font:700 9px/1 ui-monospace,monospace;letter-spacing:2px}.welcome:after{width:230px;height:230px;right:-45px;top:-95px;border:1px solid #45d7e82b;box-shadow:0 0 0 24px #45d7e80a,0 0 0 50px #45d7e806,0 0 55px #1689bb12}.eyebrow{color:#58dce8;font:750 9px/1.5 ui-monospace,monospace;letter-spacing:2px}.welcome h2{font-size:clamp(25px,3vw,36px);letter-spacing:-1.1px}.welcome p{color:#a5bdce}.welcome .btn{position:relative;z-index:1}
+.stat,.panel,.project,.task,.idea,.projectcard,.tooltile,.record{background:linear-gradient(145deg,rgba(16,30,45,.96),rgba(11,22,34,.98));border:1px solid #1c3549;border-radius:13px;box-shadow:0 8px 26px #00000012}.stat{padding:16px;position:relative;overflow:hidden}.stat:after{content:"";position:absolute;right:-20px;top:-24px;width:74px;height:74px;border:1px solid #3c9fba20;border-radius:50%;box-shadow:0 0 0 12px #3c9fba08}.stathead{color:#89a3b6;font-size:10px;letter-spacing:.3px}.stat strong{font-size:29px;color:#e8f7ff;letter-spacing:-1.2px}.stat .trend{color:#58c9d4}.panel{padding:18px}.panelhead h3{color:#d9eaf4;font-size:14px}.project{background:#101f2e}.projectcard,.tooltile,.record{background:linear-gradient(145deg,#112236,#0d1927)}.projectcard h3,.record h3,.tooltile h3{color:#e2f1f8}.tooltile{transition:transform .18s,border-color .18s}.tooltile:hover,.projectcard:hover{transform:translateY(-2px);border-color:#34718c}.tooltile .bigico{filter:saturate(.8)}
+.tag{background:#122e43;color:#9bdce8;border:1px solid #24516b}.tag.green{background:#12352f;color:#83dfbd;border-color:#24634f}.tag.orange{background:#382b1b;color:#f0c68d;border-color:#6b4c29}
+.field{background:#091521;border:1px solid #244056;color:#e2f1f8;border-radius:9px}.field::placeholder{color:#61798c}.field:focus{border-color:#3aafc4;box-shadow:0 0 0 3px #39c5dc18}.group label{color:#94afc1}.progress{background:#1b3447}.progress span{background:linear-gradient(90deg,#238fca,#4bd7df)}
+.taskrow{background:#101f2e;border-color:#1e394e}.taskrow input{accent-color:#42c7d9}.taskmeta,.muted{color:#8299aa}.output{background:#08131e;border-color:#24445b;color:#cce5f1}.empty{border-color:#29485c;color:#829aaa}.empty b{color:#dcebf4}
+.modal{background:#0d1a28;border-color:#2b526b;box-shadow:0 25px 100px #000c}.modal::backdrop{background:#02070dc9;backdrop-filter:blur(8px)}.imageitem{background:#102033;border-color:#1e3a50}.imageitem img{background:#08131e}.mapcell{background:#0b1926;border-color:#24445b}.mapcell:focus{outline:2px solid #45d7e8}.divider{background:#1c3448}.mobileNav{background:rgba(8,16,26,.94);border-top:1px solid #214056;backdrop-filter:blur(18px);box-shadow:0 -8px 26px #0005}.mobileNav button{color:#7692a6}.mobileNav button.active{color:#59dce8}.toast{background:#102a3c;border-color:#2d7188;color:#e6faff}
+#page-ai iframe{background:#fff;border-color:#264c64!important}#page-ai .panel{background:linear-gradient(145deg,#102236,#0d1927)}
+::selection{background:#277f9c;color:white}
+@media(max-width:850px){.main{padding-top:15px}.topbar{padding-bottom:12px}.welcome{padding:22px}.welcome:before{display:none}.mobileNav button{font-size:9px}.mobileNav button span{font-size:17px}}
+@media(max-width:540px){.topbar h1{font-size:22px}.topright{gap:5px}.topright .btn{font-size:10px;padding:7px}.welcome h2{font-size:27px}.stats{gap:9px}.stat{padding:13px}.stat strong{font-size:25px}.panel{padding:14px}.mobileNav{padding-left:2px;padding-right:2px}.mobileNav button{padding:4px 3px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+
+
+/* GAMEVAULT 2.5 — FUTURE INTERFACE / NEON CONTROL DECK */
+:root{
+ --bg:#050711;--side:#080d1b;--panel:#0b1425;--panel2:#101e35;
+ --line:#1a3150;--txt:#edf7ff;--muted:#8198b8;
+ --purple:#a879ff;--blue:#568cff;--cyan:#4cecff;--green:#57e6bf;
+ --orange:#ffc477;--red:#ff668d;--r:15px;
+ --glow-c:0 0 18px #42e7ff28;--glow-p:0 0 22px #a879ff26
+}
+html{background:var(--bg);scroll-behavior:smooth}
+body{
+ background:radial-gradient(ellipse at 12% 0%,#15265a55 0,transparent 32%),
+ radial-gradient(ellipse at 92% 10%,#063e5550 0,transparent 30%),
+ radial-gradient(ellipse at 50% 100%,#25104a33 0,transparent 38%),#050711;
+ color:var(--txt);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+body:before{z-index:0;opacity:.24;background-image:linear-gradient(#3d75a522 1px,transparent 1px),linear-gradient(90deg,#3d75a522 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(ellipse at 50% 0%,black,transparent 78%)}
+body:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 3px,#8bdfff0b 4px,transparent 5px);mix-blend-mode:screen}
+.shell,.main,.sidebar,.mobileNav,.toast,.modal{position:relative;z-index:1}
+.shell{grid-template-columns:258px minmax(0,1fr)}
+.sidebar{background:linear-gradient(180deg,#090f20f5,#070b16f5);border-right:1px solid #24415f;box-shadow:12px 0 50px #0005;backdrop-filter:blur(22px)}
+.brandmark{position:relative;background:linear-gradient(145deg,#172e61,#0a5266);border:1px solid #4cecff80;color:#8ff6ff;border-radius:13px;box-shadow:inset 0 0 20px #4cecff25,0 0 26px #23c8ef30}
+.brandmark:after{content:"";position:absolute;inset:-5px;border:1px solid #4cecff30;border-radius:16px;animation:gvPulse 3.2s ease-in-out infinite}
+.brand b{letter-spacing:.6px;text-shadow:0 0 18px #70dcff33}.brand small{color:#5d8fae;letter-spacing:2.1px}
+.navlabel{color:#4d8ba9;letter-spacing:2.4px}
+.nav button{border:1px solid transparent;color:#91a9c8;border-radius:10px;transition:all .22s ease;position:relative;overflow:hidden}
+.nav button:before{content:"";position:absolute;left:0;top:15%;bottom:15%;width:2px;background:var(--cyan);opacity:0;box-shadow:0 0 12px var(--cyan);transition:opacity .2s}
+.nav button.active,.nav button:hover{background:linear-gradient(100deg,#12344bba,#171c3bbb);border-color:#2a6782;color:#f1fbff;box-shadow:inset 0 0 22px #38dfff0c,0 0 18px #28c5ed12}
+.nav button.active:before{opacity:1}.nav button.active{box-shadow:inset 0 0 22px #38dfff10,0 0 20px #28c5ed15}
+.nav button.active .ico{color:var(--cyan);text-shadow:0 0 12px #4cecff99}
+.sidebottom{background:linear-gradient(135deg,#10253b,#10142c);border:1px solid #28516b;box-shadow:inset 0 1px #ffffff0b,0 0 22px #0ebce512}
+.sidebottom b{color:#9cefff}.sidebottom p{color:#839bb8}
+.main{padding-top:27px}
+.topbar{border-bottom:1px solid #1c3654;padding-bottom:17px;position:relative}
+.topbar:after{content:"";position:absolute;bottom:-1px;left:0;width:150px;height:1px;background:linear-gradient(90deg,var(--cyan),transparent);box-shadow:0 0 12px var(--cyan)}
+.crumb{color:#5f9ab8;letter-spacing:2px;font:700 9px/1.5 ui-monospace,SFMono-Regular,monospace}
+.topbar h1{letter-spacing:-.8px;text-shadow:0 0 25px #5adfff20}
+.avatar{background:linear-gradient(145deg,#2c2360,#07556a);border:1px solid #4cecff70;color:#a8f8ff;box-shadow:inset 0 0 16px #4cecff20,0 0 18px #4cecff20}
+.btn{background:linear-gradient(145deg,#13243b,#0d192c);border:1px solid #2a4969;border-radius:10px;box-shadow:inset 0 1px #ffffff0a;transition:transform .18s,border-color .18s,box-shadow .18s}
+.btn:hover{border-color:#4cecff;box-shadow:0 0 18px #4cecff20,inset 0 0 14px #4cecff0b;transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(110deg,#176c9d,#5144a4 58%,#176b83);border:1px solid #53dff0;color:white;box-shadow:0 0 22px #2bbee933,inset 0 1px #ffffff30;position:relative;overflow:hidden}
+.btn.primary:after{content:"";position:absolute;top:-80%;left:-30%;width:25%;height:260%;background:#ffffff24;transform:rotate(25deg);transition:left .45s}
+.btn.primary:hover:after{left:120%}.btn.primary:hover{box-shadow:0 0 28px #32d7f055,0 0 55px #7755ff22}
+.welcome{background:linear-gradient(112deg,#0d2038f5,#111b37f5 55%,#11132bf5);border:1px solid #32617e;border-radius:18px;box-shadow:inset 0 1px #ffffff13,0 18px 55px #0004,0 0 35px #0aaacb12;isolation:isolate}
+.welcome:before{content:"G V  /  NEURAL CREATION SYSTEM     •     BUILD 02.5";position:absolute;right:23px;bottom:18px;color:#5d8da9;font:700 8px/1 ui-monospace,monospace;letter-spacing:1.6px}
+.welcome:after{width:260px;height:260px;right:-45px;top:-125px;border:1px solid #4cecff55;box-shadow:0 0 0 15px #4cecff0b,0 0 0 31px #a879ff0b,0 0 0 55px #4cecff08,0 0 65px #23c9ef18;animation:gvOrbit 24s linear infinite}
+.welcome h2{background:linear-gradient(100deg,#fff 15%,#b5f5ff 55%,#c9b8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.eyebrow{color:#5cecff;text-shadow:0 0 14px #4cecff55;font:800 9px/1.5 ui-monospace,monospace;letter-spacing:2.4px}
+.welcome p{color:#a6bdd5}
+.stat,.panel,.project,.task,.idea,.projectcard,.tooltile,.record{background:linear-gradient(145deg,#101d31ed,#0a1424f5);border:1px solid #203c5a;border-radius:15px;box-shadow:inset 0 1px #ffffff0a,0 12px 32px #0003;position:relative;overflow:hidden}
+.stat:before,.panel:before,.tooltile:before,.projectcard:before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,#55eaff66,transparent);opacity:.7;pointer-events:none}
+.stat{padding:16px;transition:transform .2s,border-color .2s,box-shadow .2s}.stat:hover{transform:translateY(-3px);border-color:#367d9c;box-shadow:0 12px 35px #0005,0 0 22px #24c8e91c}
+.stat:after{border-color:#49dff02b;box-shadow:0 0 0 12px #4cecff09,0 0 25px #4cecff12}
+.stathead{color:#8aa9c3;font:650 10px/1.4 ui-monospace,monospace;letter-spacing:.4px}.stat strong{color:#effaff;text-shadow:0 0 18px #59ddff2b}.stat .trend{color:#58dfd2}
+.panel{padding:18px;backdrop-filter:blur(10px)}.panelhead h3{color:#e5f7ff}.panelhead .btn{font-size:11px}
+.project,.taskrow{background:#0d1a2c;border-color:#1d3b58}.projectcard,.tooltile,.record{background:linear-gradient(145deg,#12243b,#0b1729);transition:transform .2s,border-color .2s,box-shadow .2s}.projectcard:hover,.tooltile:hover{transform:translateY(-3px);border-color:#48cce3;box-shadow:0 12px 32px #0005,0 0 20px #2bc9e51c}
+.tooltile .bigico{filter:drop-shadow(0 0 10px #50dfff66)}
+.tag{background:#102e47;color:#a8eff8;border-color:#28617a}.tag.green{background:#10372f;color:#83ebc7;border-color:#28745c}.tag.orange{background:#382a1b;color:#ffcf91;border-color:#72512d}
+.field{background:#07111f;border:1px solid #24435f;border-radius:10px;color:#e8f7ff;box-shadow:inset 0 2px 8px #0004}.field:focus{border-color:#4cecff;box-shadow:0 0 0 3px #4cecff18,0 0 18px #4cecff12}.field::placeholder{color:#607b98}
+.group label{color:#9bb8d0}.progress{background:#172b43}.progress span{background:linear-gradient(90deg,#347dff,#4cecff,#a879ff);box-shadow:0 0 12px #4cecff88}
+.taskrow{border-radius:11px}.taskrow input{accent-color:#4cecff}.taskrow.done{opacity:.68}
+.output{background:#07111e;border-color:#28506c;color:#bcecff;box-shadow:inset 0 0 18px #0005}
+.empty{border-color:#2b5270;background:#0b1725aa}.empty b{color:#e8f7ff}
+.modal{background:linear-gradient(145deg,#101d32,#080f1d);border-color:#3a6886;box-shadow:0 25px 100px #000d,0 0 35px #21c5e51c}.modal::backdrop{background:#02040bdc;backdrop-filter:blur(10px)}
+.imageitem{background:#0d1a2c;border-color:#24445f}.imageitem img{background:#07111f}
+.mapcell{background:#091728;border-color:#28506c}.mapcell:hover{border-color:#4cecff;box-shadow:0 0 12px #4cecff33}
+.divider{background:linear-gradient(90deg,transparent,#28516e,transparent)}
+.mobileNav{background:#070d1cf2;border-top:1px solid #28516e;box-shadow:0 -10px 35px #0009,0 0 25px #12bfe512;backdrop-filter:blur(22px)}
+.mobileNav button{color:#7995b2;transition:color .2s,transform .2s}.mobileNav button.active{color:#61efff;text-shadow:0 0 14px #4cecff88}.mobileNav button.active span{filter:drop-shadow(0 0 7px #4cecffaa);transform:translateY(-1px)}
+.toast{background:#102b40;border-color:#3caac1;color:#e7fbff;box-shadow:0 8px 35px #0009,0 0 22px #31cce522}
+#page-ai iframe{background:#fff;border:1px solid #2a6580!important;border-radius:12px}
+::selection{background:#4cecff;color:#04101a}
+@keyframes gvPulse{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.85;transform:scale(1.055)}}
+@keyframes gvOrbit{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@media(max-width:850px){.main{padding-top:15px}.sidebar{display:none}.welcome:before{display:none}.mobileNav{padding-left:4px;padding-right:4px}.mobileNav button.active{background:linear-gradient(180deg,#15364b55,transparent);border-radius:9px}}
+@media(max-width:540px){.welcome{padding:20px;border-radius:15px}.welcome h2{font-size:28px}.welcome:after{right:-150px;opacity:.8}.stats{gap:9px}.stat{padding:13px}.panel{padding:14px}.topbar{gap:7px}.topright{gap:5px}.topright .btn{font-size:10px;padding:7px}.mobileNav{padding-bottom:calc(8px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.brandmark:after,.welcome:after{animation:none!important}*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+
+
+/* GameVault 2.7 — mobile-first controls and selectable visual themes */
+:root{--accent:#46d9ff;--accent2:#557cff;--glow:#20bfff33}
+.btn,button,.field{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn{min-height:44px;padding:10px 16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1.15;font-size:13px;font-weight:700;border-radius:12px;white-space:normal;text-align:center;transition:background .16s,border-color .16s,box-shadow .16s,transform .12s}
+.btn.sm{min-height:40px;padding:8px 12px;font-size:12px;border-radius:10px}
+.btn.primary{background:linear-gradient(135deg,var(--accent2),var(--accent));border:1px solid color-mix(in srgb,var(--accent) 70%,white);color:#06121b;box-shadow:0 5px 18px var(--glow)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+.btn.danger{background:#351d2b;border:1px solid #79405a;color:#ffc1d0}
+.btn:active{transform:scale(.97)}
+.themePicker{width:auto;min-width:145px;max-width:180px;min-height:42px;padding:9px 30px 9px 12px;font-weight:700;cursor:pointer;background-color:var(--panel2)}
+.topright{flex-wrap:wrap;justify-content:flex-end}
+.mobileNav{gap:5px;justify-content:flex-start;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:8px 10px calc(8px + env(safe-area-inset-bottom));}
+.mobileNav::-webkit-scrollbar{display:none}
+.mobileNav button{flex:0 0 68px;min-width:68px;min-height:58px;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:10px;line-height:1.1;border:1px solid transparent;border-radius:12px;white-space:nowrap}
+.mobileNav button span{font-size:19px;line-height:1}
+.mobileNav button.active{border-color:color-mix(in srgb,var(--accent) 55%,transparent);background:color-mix(in srgb,var(--accent) 13%,var(--panel));color:var(--accent);box-shadow:0 0 15px var(--glow)}
+.field{min-height:44px;font-size:16px}
+.mapcell{min-height:0;min-width:0}
+@media(max-width:850px){
+ .main{padding:14px 13px calc(104px + env(safe-area-inset-bottom));width:100%}
+ .topbar{align-items:flex-start;gap:10px}
+ .topbar h1{font-size:21px}
+ .topright{max-width:62%;gap:6px}
+ .topright .btn{min-height:40px;padding:8px 10px;font-size:11px}
+ .themePicker{flex:1 1 100%;max-width:none;min-width:0;min-height:40px}
+ .welcome{padding:19px;border-radius:16px}
+ .welcome h2{font-size:clamp(25px,7vw,32px)}
+ .stats{gap:8px}.stat{padding:12px}.stat strong{font-size:23px}
+ .panel{padding:13px}.sectionintro{gap:10px}
+ .sectionintro>.btn{width:100%}
+ .toolbar{gap:7px}.toolbar .btn{flex:1 1 calc(50% - 7px)}
+ .cards{grid-template-columns:repeat(1,minmax(0,1fr))}
+ .projecttop,.cardfoot{flex-wrap:wrap}
+ .modal{width:calc(100% - 18px);max-height:88dvh;overflow:auto;border-radius:17px}
+ .modalbody{padding:15px}
+ .modalactions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+ .modalactions .btn{width:100%;min-width:0}
+ .toast{bottom:calc(82px + env(safe-area-inset-bottom));max-width:calc(100% - 30px);text-align:center}
+}
+@media(max-width:420px){
+ .topbar{display:block}.topright{max-width:none;display:grid;grid-template-columns:1fr 1fr;margin-top:12px}
+ .themePicker{grid-column:1/-1;width:100%}.topright .avatar{display:none}
+ .topright .btn{width:100%;font-size:12px}
+ .stats{grid-template-columns:1fr 1fr}
+ .stathead{font-size:10px}.stat strong{font-size:21px}
+ .modalactions{grid-template-columns:1fr}
+ .mapgrid{gap:2px}.mapcell{border-radius:4px}
+}
+/* Theme palettes */
+body[data-theme="future"]{--bg:#07111f;--side:#091728;--panel:#0d1d30;--panel2:#142943;--line:#24435e;--txt:#eaf7ff;--muted:#91afc4;--accent:#42dcff;--accent2:#477dff;--glow:#28cfff38;background:radial-gradient(ellipse at 75% -15%,#143c65 0,transparent 38%),var(--bg)}
+body[data-theme="hacker"]{--bg:#050b08;--side:#07130c;--panel:#0b1b11;--panel2:#102719;--line:#1d5634;--txt:#d9ffe5;--muted:#83b997;--accent:#39ff82;--accent2:#00a85a;--glow:#00ff6738;background:radial-gradient(ellipse at 70% -15%,#07391c 0,transparent 40%),var(--bg)}
+body[data-theme="halloween"]{--bg:#100817;--side:#180d20;--panel:#21112a;--panel2:#30183a;--line:#59316b;--txt:#fff0dc;--muted:#c0a1c9;--accent:#ff9b35;--accent2:#a94cff;--glow:#ff8a2538;background:radial-gradient(ellipse at 75% -15%,#55205f 0,transparent 42%),var(--bg)}
+body[data-theme="christmas"]{--bg:#071510;--side:#0b1d17;--panel:#10271e;--panel2:#19372a;--line:#315b43;--txt:#f1fff5;--muted:#a3c4ad;--accent:#f2c96d;--accent2:#c83c52;--glow:#e8c15a35;background:radial-gradient(ellipse at 75% -15%,#174b36 0,transparent 42%),var(--bg)}
+body[data-theme="cyberpunk"]{--bg:#10091c;--side:#180d29;--panel:#211337;--panel2:#2c1948;--line:#58316f;--txt:#fff0ff;--muted:#c2a5d7;--accent:#ff4fd8;--accent2:#35d9ff;--glow:#ff4fd844;background:radial-gradient(ellipse at 75% -15%,#56205f 0,transparent 42%),var(--bg)}
+body[data-theme="ice"]{--bg:#07131d;--side:#0a1d2b;--panel:#102638;--panel2:#17364d;--line:#315d78;--txt:#effaff;--muted:#9bbdce;--accent:#a8f0ff;--accent2:#399bdf;--glow:#7de8ff38;background:radial-gradient(ellipse at 75% -15%,#1b5775 0,transparent 42%),var(--bg)}
+body[data-theme] .sidebar,body[data-theme] .mobileNav{background:color-mix(in srgb,var(--side) 94%,transparent);border-color:var(--line)}
+body[data-theme] .brandmark{background:linear-gradient(135deg,var(--accent2),var(--accent));box-shadow:0 0 20px var(--glow)}
+body[data-theme] .nav button.active{background:color-mix(in srgb,var(--accent) 13%,var(--panel));border-color:var(--line);box-shadow:inset 3px 0 var(--accent);color:var(--txt)}
+body[data-theme] .welcome{background:linear-gradient(115deg,color-mix(in srgb,var(--accent2) 24%,var(--panel)),var(--panel) 75%);border-color:var(--line)}
+body[data-theme] .stat,body[data-theme] .panel,body[data-theme] .projectcard,body[data-theme] .tooltile,body[data-theme] .record,body[data-theme] .imageitem{background:var(--panel);border-color:var(--line)}
+body[data-theme] .btn.primary{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#061018;border-color:var(--accent)}
+body[data-theme] .field{background:color-mix(in srgb,var(--panel2) 65%,var(--bg));border-color:var(--line);color:var(--txt)}
+body[data-theme] .tag{background:color-mix(in srgb,var(--accent) 12%,var(--panel2));border-color:var(--line);color:var(--txt)}
+body[data-theme] .progress span{background:linear-gradient(90deg,var(--accent2),var(--accent))}
+
 </style></head>
 <body>
 <div class="shell">
 <aside class="sidebar">
- <div class="brand"><div class="brandmark">🎮</div><div><b>GameVault</b><small>CREATOR WORKSPACE 2.0</small></div></div>
+ <div class="brand"><div class="brandmark">🎮</div><div><b>GameVault</b><small>GAME DEVELOPMENT HUB</small></div></div>
  <div class="navlabel">WORKSPACE</div><nav class="nav" id="sideNav">
  <button class="active" data-page="dashboard"><span class="ico">▦</span>Dashboard</button>
  <button data-page="projects"><span class="ico">▣</span>Projetos</button>
  <button data-page="design"><span class="ico">✦</span>Game Design Studio</button>
  <button data-page="ai"><span class="ico">⌘</span>AI Studio</button>
  <button data-page="library"><span class="ico">▧</span>Biblioteca de imagens</button>
- <button data-page="tasks"><span class="ico">☑</span>Tarefas e objetivos</button></nav>
+ <button data-page="tasks"><span class="ico">☑</span>Tarefas e objetivos</button>
+ <button data-page="code"><span class="ico">⌘</span>Code Studio</button>
+ <button data-page="assets"><span class="ico">🧊</span>3D Studio</button>
+ <button data-page="maps"><span class="ico">▦</span>Map Designer</button>
+ <button data-page="characters"><span class="ico">♙</span>Character Creator</button>
+ <button data-page="bugs"><span class="ico">🐞</span>Bug Tracker</button>
+ <button data-page="calendar"><span class="ico">▦</span>Calendário</button></nav>
  <div class="sidebottom"><b>⚡ O teu centro criativo</b><p>Ideias organizadas. Jogos em construção. Um projeto de cada vez.</p></div>
 </aside>
 <main class="main">
- <header class="topbar"><div><div class="crumb">GAMEVAULT / WORKSPACE</div><h1 id="pageTitle">Dashboard</h1></div><div class="topright"><button class="btn ghost" id="backupBtn">↧ Backup</button><button class="btn primary" id="quickAdd">＋ Novo projeto</button><div class="avatar">Y</div></div></header>
+ <header class="topbar"><div><div class="crumb">GAMEVAULT / WORKSPACE</div><h1 id="pageTitle">Dashboard</h1></div><div class="topright"><select class="field themePicker" id="themePicker" aria-label="Tema visual"><option value="future">◈ Futurista</option><option value="hacker">⌘ Hacker</option><option value="halloween">☾ Halloween</option><option value="christmas">❄ Natal</option><option value="cyberpunk">✦ Cyberpunk</option><option value="ice">◇ Ice Tech</option></select><button class="btn ghost" id="backupBtn">↧ Backup</button><button class="btn ghost" id="restoreBtn">↥ Importar</button><input id="restoreFile" type="file" accept="application/json" hidden><button class="btn primary" id="quickAdd">＋ Novo projeto</button><div class="avatar">Y</div></div></header>
  <section class="page active" id="page-dashboard">
   <div class="welcome"><div class="eyebrow">YOUR CREATOR HQ</div><h2>Transforma ideias<br>em mundos jogáveis.</h2><p>O teu espaço para planear, desenhar e acompanhar jogos Roblox, experiências HTML e projetos 3D — incluindo terror.</p><button class="btn primary" onclick="go('projects');openProject()">＋ Criar projeto</button></div>
   <div class="stats">
@@ -53,9 +259,9 @@
   <div class="panel" style="margin-top:14px"><div class="panelhead"><h3>📚 Documentos de Game Design</h3><span class="tiny muted" id="designCount">0 documentos</span></div><div id="designList" class="cards"></div><div class="empty" id="designEmpty"><b>O teu caderno está vazio</b>Cria personagens, mapas, mecânicas ou histórias para as guardar aqui.</div></div>
  </section>
  <section class="page" id="page-ai">
-  <div class="sectionintro"><div><h2>GameVault AI</h2><p>Assistente de IA para desenvolver as tuas ideias e projetos de jogos.</p></div><span class="tag green">CHAT IA</span></div>
+  <div class="sectionintro"><div><h2>Assistente</h2><p>Um espaço de apoio para desbloquear ideias e resolver desafios dos teus projetos.</p></div><span class="tag green">FERRAMENTAS</span></div>
   <div class="panel" style="padding:12px">
-   <div class="panelhead" style="padding:5px 5px 10px"><div><h3>✦ Assistente de IA</h3><span class="tiny muted">Chat externo incorporado · sem API Key no GameVault</span></div><a class="btn sm" href="https://free.ai/" target="_blank" rel="noopener">Abrir Free.ai ↗</a></div>
+   <div class="panelhead" style="padding:5px 5px 10px"><div><h3>Assistente de desenvolvimento</h3><span class="tiny muted">Chat externo incorporado · sem API Key no GameVault</span></div><a class="btn sm" href="https://free.ai/" target="_blank" rel="noopener">Abrir Free.ai ↗</a></div>
    <iframe title="Chat de IA Free.ai" src="https://free.ai/embed/chat/" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="clipboard-write" style="display:block;width:100%;height:min(68vh,680px);min-height:480px;border:1px solid var(--line);border-radius:13px;background:#fff"></iframe>
    <p class="tiny muted" style="margin:10px 5px 2px">O chat é fornecido por um serviço externo. A disponibilidade e os limites gratuitos dependem desse serviço. Não coloques palavras-passe, dados pessoais ou informações privadas no chat.</p>
   </div>
@@ -68,7 +274,7 @@
     <div class="group"><label>Estilo visual</label><select class="field" id="aiStyle"><option>3D estilizado</option><option>Realista</option><option>Low-poly</option><option>Cartoon</option><option>Pixel art</option><option>Atmosférico e sombrio</option></select></div>
     <div class="group full"><label>Descreve a tua ideia</label><textarea class="field" id="aiIdea" placeholder="Ex.: Um jogo cooperativo de terror numa fábrica abandonada, com puzzles e criaturas..."></textarea></div>
    </div>
-   <div class="modalactions" style="justify-content:flex-start"><button class="btn primary" id="generateBtn">✦ Preparar prompt</button><button class="btn" id="clearAI">Limpar</button></div>
+   <div class="modalactions" style="justify-content:flex-start"><button class="btn primary" id="generateBtn">Preparar instruções</button><button class="btn" id="clearAI">Limpar</button></div>
    <div id="aiOutput" class="output" hidden></div><div id="aiCopyRow" style="margin-top:9px" hidden><button class="btn sm" id="copyAI">Copiar prompt</button></div>
   </div>
   <div class="panel" style="margin-top:14px"><h3 style="margin:0 0 6px;font-size:14px">ℹ️ Sobre a integração</h3><p class="tiny muted" style="margin:0">O chat é carregado a partir do Free.ai num painel incorporado; o GameVault não guarda nem controla as conversas desse serviço. O gerador de prompts funciona localmente e continua disponível se o chat externo estiver temporariamente indisponível.</p></div>
@@ -83,9 +289,16 @@
   <div class="toolbar"><input id="taskSearch" class="field search" placeholder="⌕ Procurar tarefas..."><select id="taskFilter" class="field"><option value="all">Todas</option><option value="open">Por fazer</option><option value="done">Concluídas</option></select></div>
   <div class="panel"><div class="panelhead"><h3>Checklist de desenvolvimento</h3><span class="tiny muted" id="taskCount">0 tarefas</span></div><div class="tasklist" id="taskList"></div><div class="empty" id="taskEmpty"><b>Sem tarefas por agora</b>Adiciona objetivos para manter os teus projetos em movimento.</div></div>
  </section>
+
+ <section class="page" id="page-code"><div class="sectionintro"><div><h2>Code Studio</h2><p>Escreve, guarda e exporta rascunhos HTML, CSS, JavaScript e Luau.</p></div><button class="btn primary" id="downloadCode">↓ Exportar ficheiro</button></div><div class="panel"><div class="formgrid"><div class="group"><label>Nome do ficheiro</label><input class="field" id="codeName" value="script.lua"></div><div class="group"><label>Linguagem</label><select class="field" id="codeLang"><option value="lua">Luau / Lua</option><option value="html">HTML</option><option value="css">CSS</option><option value="javascript">JavaScript</option><option value="json">JSON</option><option value="txt">Texto</option></select></div><div class="group full"><label>Código</label><textarea class="field" id="codeText" style="min-height:330px;font-family:ui-monospace,monospace" spellcheck="false" placeholder="-- Começa a escrever o teu código aqui..."></textarea></div></div><div class="toolbar"><button class="btn primary" id="saveCode">Guardar rascunho</button><button class="btn" id="copyCode">Copiar código</button><button class="btn danger" id="clearCode">Limpar editor</button></div><div id="codeSaved" class="tiny muted"></div></div><div class="panel" style="margin-top:13px"><h3>Rascunhos guardados</h3><div id="codeList" class="cards"></div><div id="codeEmpty" class="empty">Ainda não guardaste rascunhos.</div></div></section>
+ <section class="page" id="page-assets"><div class="sectionintro"><div><h2>3D Studio</h2><p>Catálogo de modelos, animações, sons, texturas e outros assets.</p></div><button class="btn primary" id="addAsset">＋ Novo asset</button></div><div class="toolbar"><input class="field search" id="assetSearch" placeholder="Procurar assets..."><select class="field" id="assetType"><option value="all">Todos os tipos</option><option>Modelo 3D</option><option>Animação</option><option>Textura</option><option>Som</option><option>VFX</option><option>Outro</option></select></div><div class="panel"><div id="assetList" class="cards"></div><div id="assetEmpty" class="empty">Ainda não tens assets registados.</div></div></section>
+ <section class="page" id="page-maps"><div class="sectionintro"><div><h2>Map Designer</h2><p>Desenha um mapa em grelha e guarda a disposição das zonas.</p></div><button class="btn primary" id="saveMap">Guardar mapa</button></div><div class="panel"><div class="toolbar"><input class="field" id="mapName" placeholder="Nome do mapa" value="Novo mapa"><select class="field" id="mapBrush"><option value="⬜">Vazio</option><option value="🟩">Relva</option><option value="🟫">Parede</option><option value="🟦">Água</option><option value="🟥">Perigo</option><option value="🟨">Spawn</option><option value="🚪">Porta</option></select><button class="btn" id="clearMap">Limpar grelha</button></div><div id="mapGrid" class="mapgrid" aria-label="Grelha de mapa"></div><p class="tiny muted">Escolhe um elemento e toca nas células para construir. A grelha é um esquema, não um mapa 3D exportável.</p></div><div class="panel" style="margin-top:13px"><h3>Mapas guardados</h3><div id="mapList" class="cards"></div><div id="mapEmpty" class="empty">Ainda não guardaste mapas.</div></div></section>
+ <section class="page" id="page-characters"><div class="sectionintro"><div><h2>Character Creator</h2><p>Cria fichas de heróis, inimigos, NPCs e criaturas.</p></div><button class="btn primary" id="addCharacter">＋ Criar personagem</button></div><div id="characterList" class="cards"></div><div id="characterEmpty" class="empty">Ainda não criaste personagens.</div></section>
+ <section class="page" id="page-bugs"><div class="sectionintro"><div><h2>Bug Tracker</h2><p>Regista problemas, prioridade, estado e soluções encontradas.</p></div><button class="btn primary" id="addBug">＋ Registar bug</button></div><div class="toolbar"><select class="field" id="bugFilter"><option value="all">Todos os estados</option><option>Aberto</option><option>Em análise</option><option>Resolvido</option></select></div><div id="bugList" class="projectlist"></div><div id="bugEmpty" class="empty">Nenhum bug registado. Excelente!</div></section>
+ <section class="page" id="page-calendar"><div class="sectionintro"><div><h2>Calendário de desenvolvimento</h2><p>Datas limite das tuas tarefas e marcos de projeto.</p></div><button class="btn" onclick="go('tasks')">Gerir tarefas</button></div><div class="panel"><div class="panelhead"><h3>Próximas datas</h3><span class="tiny muted" id="calendarCount"></span></div><div id="calendarList" class="tasklist"></div><div id="calendarEmpty" class="empty">Adiciona datas limite às tarefas para as veres aqui.</div></div></section>
 </main></div>
 <nav class="mobileNav" id="mobileNav">
- <button class="active" data-page="dashboard"><span>▦</span>Início</button><button data-page="projects"><span>▣</span>Projetos</button><button data-page="design"><span>✦</span>Design</button><button data-page="ai"><span>⌘</span>AI Studio</button><button data-page="library"><span>▧</span>Imagens</button><button data-page="tasks"><span>☑</span>Tarefas</button>
+ <button class="active" data-page="dashboard"><span>▦</span>Início</button><button data-page="projects"><span>▣</span>Projetos</button><button data-page="design"><span>✦</span>Design</button><button data-page="ai"><span>⌘</span>AI</button><button data-page="code"><span>⌘</span>Código</button><button data-page="assets"><span>🧊</span>3D</button><button data-page="maps"><span>▦</span>Mapas</button><button data-page="characters"><span>♙</span>Heróis</button><button data-page="bugs"><span>🐞</span>Bugs</button><button data-page="calendar"><span>▦</span>Datas</button>
 </nav>
 <dialog class="modal" id="projectModal"><form class="modalbody" id="projectForm"><div class="modalhead"><h3 id="projectModalTitle">Novo projeto</h3><button type="button" class="btn sm" onclick="closeModal('projectModal')">✕</button></div><input type="hidden" id="projectId"><div class="formgrid">
 <div class="group full"><label>Nome do projeto *</label><input class="field" id="pName" required maxlength="80" placeholder="Ex.: Toy Factory Chapter 2"></div>
@@ -100,14 +313,14 @@
 <div class="toast" id="toast"></div>
 <script>
 const KEY='gamevault_2_data';
-const fresh=()=>({projects:[],tasks:[],design:[],images:[]});
+const fresh=()=>({projects:[],tasks:[],design:[],images:[],codes:[],assets:[],maps:[],characters:[],bugs:[]});
 let db;try{db=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){db=fresh()}
 for(const k of Object.keys(fresh()))if(!Array.isArray(db[k]))db[k]=[];
 const $=id=>document.getElementById(id),uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){toast('Armazenamento cheio. Remove algumas imagens e tenta novamente.')}}function toast(s){$('toast').textContent=s;$('toast').style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$('toast').style.display='none',2300)}
-const pages={dashboard:'Dashboard',projects:'Projetos',design:'Game Design Studio',ai:'AI Studio',library:'Biblioteca de imagens',tasks:'Tarefas e objetivos'};
-function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+p));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===p));$('pageTitle').textContent=pages[p];if(p==='tasks')renderTasks();if(p==='projects')renderProjects();if(p==='design')renderDesign();if(p==='library')renderImages();if(p==='dashboard')renderDashboard();window.scrollTo({top:0,behavior:'smooth'})}
+const pages={dashboard:'Dashboard',projects:'Projetos',design:'Game Design Studio',ai:'AI Studio',library:'Biblioteca de imagens',tasks:'Tarefas e objetivos',code:'Code Studio',assets:'3D Studio',maps:'Map Designer',characters:'Character Creator',bugs:'Bug Tracker',calendar:'Calendário'};
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+p));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===p));$('pageTitle').textContent=pages[p];if(p==='tasks')renderTasks();if(p==='projects')renderProjects();if(p==='design')renderDesign();if(p==='library')renderImages();if(p==='dashboard')renderDashboard();if(p==='code')renderCodes();if(p==='assets')renderAssets();if(p==='maps')renderMaps();if(p==='characters')renderCharacters();if(p==='bugs')renderBugs();if(p==='calendar')renderCalendar();window.scrollTo({top:0,behavior:'smooth'})}
 window.go=go;
 document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
 function openDialog(id){$(id).showModal()}function closeModal(id){$(id).close()}window.closeModal=closeModal;
@@ -135,5 +348,65 @@ $('imageUpload').onchange=async e=>{for(const file of [...e.target.files]){if(!f
 function renderImages(){$('imageCount').textContent=db.images.length+' imagens';$('imageGrid').innerHTML=db.images.map(i=>`<div class="imageitem"><img src="${i.data}" alt="${esc(i.name)}"><div><span style="overflow-wrap:anywhere">${esc(i.name)}</span><button class="btn sm danger" onclick="deleteImage('${i.id}')">✕</button></div></div>`).join('');$('imageEmpty').hidden=db.images.length>0;$('imageGrid').hidden=!db.images.length}
 window.deleteImage=id=>{db.images=db.images.filter(i=>i.id!==id);save();renderImages();renderDashboard();toast('Imagem removida.')};
 $('backupBtn').onclick=()=>{let blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='gamevault-2-backup.json';a.click();URL.revokeObjectURL(url);toast('Backup exportado.')};
-function renderAll(){renderDashboard();renderProjects();renderTasks();renderDesign();renderImages()}renderAll();
+
+// GameVault 2.2 modules
+const addRecord=(arr,obj)=>{obj.id=uid();obj.created=Date.now();db[arr].unshift(obj);save()};
+function renderCodes(){ $('codeList').innerHTML=db.codes.map(c=>`<article class="record"><span class="tag">${esc(c.lang)}</span><h3>${esc(c.name)}</h3><p>${esc(c.code.slice(0,180))}${c.code.length>180?'…':''}</p><div class="toolbar"><button class="btn sm" onclick="loadCode('${c.id}')">Abrir</button><button class="btn sm danger" onclick="removeRecord('codes','${c.id}')">Apagar</button></div></article>`).join('');$('codeEmpty').hidden=db.codes.length>0}
+window.loadCode=id=>{let c=db.codes.find(x=>x.id===id);if(c){$('codeName').value=c.name;$('codeLang').value=c.lang;$('codeText').value=c.code;toast('Rascunho aberto no editor.')}};
+window.removeRecord=(arr,id)=>{db[arr]=db[arr].filter(x=>x.id!==id);save();renderAllExtra();toast('Registo removido.')};
+$('saveCode').onclick=()=>{let code=$('codeText').value.trim(),name=$('codeName').value.trim()||'rascunho.txt';if(!code){toast('Escreve algum código primeiro.');return}addRecord('codes',{name,lang:$('codeLang').value,code});renderCodes();$('codeSaved').textContent='Guardado em '+new Date().toLocaleString('pt-PT');toast('Rascunho guardado.')};
+$('copyCode').onclick=async()=>{try{await navigator.clipboard.writeText($('codeText').value);toast('Código copiado.')}catch(e){toast('Seleciona e copia o código manualmente.')}};$('clearCode').onclick=()=>{$('codeText').value='';toast('Editor limpo.')};
+$('downloadCode').onclick=()=>{let name=$('codeName').value.trim()||'codigo.txt',blob=new Blob([$('codeText').value],{type:'text/plain'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+function renderAssets(){let q=$('assetSearch').value.toLowerCase(),f=$('assetType').value,a=db.assets.filter(x=>(f==='all'||x.type===f)&&(x.name+' '+x.notes+' '+x.link).toLowerCase().includes(q));$('assetList').innerHTML=a.map(x=>`<article class="record"><span class="tag">${esc(x.type)}</span><h3>${esc(x.name)}</h3><p>${esc(x.notes||'Sem notas.')}</p>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">Abrir ligação ↗</a>`:''}<div class="toolbar"><button class="btn sm danger" onclick="removeRecord('assets','${x.id}')">Apagar</button></div></article>`).join('');$('assetEmpty').hidden=a.length>0}
+$('addAsset').onclick=()=>{let name=prompt('Nome do asset:');if(!name?.trim())return;let type=prompt('Tipo: Modelo 3D, Animação, Textura, Som, VFX ou Outro','Modelo 3D')||'Outro',notes=prompt('Notas / localização do ficheiro:','')||'',link=prompt('Ligação opcional (URL):','')||'';addRecord('assets',{name:name.trim(),type,notes,link});renderAssets();toast('Asset adicionado.')};$('assetSearch').oninput=renderAssets;$('assetType').onchange=renderAssets;
+let mapCells=Array(100).fill('⬜');function drawMap(){ $('mapGrid').innerHTML=mapCells.map((v,i)=>`<button class="mapcell" aria-label="Célula ${i+1}" onclick="paintMap(${i})">${v}</button>`).join('') }window.paintMap=i=>{mapCells[i]=$('mapBrush').value;drawMap()};$('clearMap').onclick=()=>{mapCells=Array(100).fill('⬜');drawMap()};$('saveMap').onclick=()=>{let name=$('mapName').value.trim()||'Mapa sem nome';addRecord('maps',{name,cells:[...mapCells]});renderMaps();toast('Mapa guardado.')};function renderMaps(){$('mapList').innerHTML=db.maps.map(m=>`<article class="record"><h3>${esc(m.name)}</h3><p>${m.cells.filter(x=>x!=='⬜').length} células preenchidas</p><div class="toolbar"><button class="btn sm" onclick="openMap('${m.id}')">Carregar</button><button class="btn sm danger" onclick="removeRecord('maps','${m.id}')">Apagar</button></div></article>`).join('');$('mapEmpty').hidden=db.maps.length>0}window.openMap=id=>{let m=db.maps.find(x=>x.id===id);if(m){mapCells=[...m.cells];$('mapName').value=m.name;drawMap();toast('Mapa carregado.')}};drawMap();
+$('addCharacter').onclick=()=>{let name=prompt('Nome da personagem:');if(!name?.trim())return;let role=prompt('Função (Herói, Vilão, NPC, Criatura...):','Herói')||'Personagem',power=prompt('Poderes / habilidades:','')||'',bio=prompt('História e aparência:','')||'';addRecord('characters',{name:name.trim(),role,power,bio});renderCharacters();toast('Personagem criada.')};function renderCharacters(){$('characterList').innerHTML=db.characters.map(c=>`<article class="record"><span class="tag">${esc(c.role)}</span><h3>♙ ${esc(c.name)}</h3><p><b>Poderes:</b> ${esc(c.power||'Por definir')}\n\n${esc(c.bio||'Sem biografia.')}</p><button class="btn sm danger" onclick="removeRecord('characters','${c.id}')">Apagar</button></article>`).join('');$('characterEmpty').hidden=db.characters.length>0}
+$('addBug').onclick=()=>{let title=prompt('Título do bug:');if(!title?.trim())return;let project=prompt('Projeto afetado (opcional):','')||'',severity=prompt('Prioridade (Baixa, Normal, Alta, Crítica):','Normal')||'Normal',details=prompt('Como reproduzir / detalhes:','')||'';addRecord('bugs',{title:title.trim(),project,severity,details,status:'Aberto'});renderBugs();toast('Bug registado.')};function renderBugs(){let f=$('bugFilter').value,a=db.bugs.filter(b=>f==='all'||b.status===f);$('bugList').innerHTML=a.map(b=>`<article class="record"><div class="projecttop"><span class="tag ${b.status==='Resolvido'?'green':''}">${esc(b.status)}</span><span class="tag orange">${esc(b.severity)}</span></div><h3>${esc(b.title)}</h3><p>${esc(b.project)}\n${esc(b.details)}</p><div class="toolbar"><select class="field" style="max-width:170px" onchange="setBugStatus('${b.id}',this.value)"><option ${b.status==='Aberto'?'selected':''}>Aberto</option><option ${b.status==='Em análise'?'selected':''}>Em análise</option><option ${b.status==='Resolvido'?'selected':''}>Resolvido</option></select><button class="btn sm danger" onclick="removeRecord('bugs','${b.id}')">Apagar</button></div></article>`).join('');$('bugEmpty').hidden=a.length>0}window.setBugStatus=(id,v)=>{let b=db.bugs.find(x=>x.id===id);if(b){b.status=v;save();renderBugs()}};$('bugFilter').onchange=renderBugs;
+function renderCalendar(){let a=db.tasks.filter(t=>t.due).sort((x,y)=>x.due.localeCompare(y.due));$('calendarCount').textContent=a.length+' datas';$('calendarList').innerHTML=a.map(t=>`<div class="taskrow ${t.done?'done':''}"><div style="min-width:82px"><b>${new Date(t.due+'T12:00:00').toLocaleDateString('pt-PT',{day:'2-digit',month:'short'})}</b></div><div style="flex:1"><div class="tasktitle">${esc(t.name)}</div><div class="taskmeta">${esc(projectName(t.project))} · ${t.done?'Concluída':'Pendente'}</div></div></div>`).join('');$('calendarEmpty').hidden=a.length>0}
+function renderAllExtra(){renderCodes();renderAssets();renderMaps();renderCharacters();renderBugs();renderCalendar()}
+$('restoreBtn').onclick=()=>$('restoreFile').click();$('restoreFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let incoming=JSON.parse(await f.text());if(!incoming||!Array.isArray(incoming.projects)||!Array.isArray(incoming.tasks))throw Error('invalid');if(!confirm('Importar este backup vai substituir os dados atuais do GameVault. Continuar?'))return;for(let k of Object.keys(fresh()))db[k]=Array.isArray(incoming[k])?incoming[k]:[];save();renderAll();renderAllExtra();toast('Backup importado.')}catch(err){toast('Ficheiro de backup inválido.')}e.target.value=''};
+
+function renderAll(){renderDashboard();renderProjects();renderTasks();renderDesign();renderImages();renderAllExtra()}renderAll();
+
+// Theme selector: persists independently from project data.
+(()=>{const picker=document.getElementById('themePicker');if(!picker)return;const allowed=['future','hacker','halloween','christmas','cyberpunk','ice'];let saved='future';try{saved=localStorage.getItem('gamevault_theme')||'future'}catch(e){}if(!allowed.includes(saved))saved='future';function applyTheme(name){if(!allowed.includes(name))name='future';document.body.dataset.theme=name;picker.value=name;const meta=document.querySelector('meta[name="theme-color"]');if(meta){const colors={future:'#07111f',hacker:'#050b08',halloween:'#100817',christmas:'#071510',cyberpunk:'#10091c',ice:'#07131d'};meta.content=colors[name]}try{localStorage.setItem('gamevault_theme',name)}catch(e){}}picker.addEventListener('change',()=>applyTheme(picker.value));applyTheme(saved)})();
 </script></body></html>
+<style>
+/* GameVault 2.6 — button system repair */
+button{ -webkit-appearance:none; appearance:none; touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:9px 15px;line-height:1.2;white-space:nowrap;text-decoration:none;border:1px solid #35445f;border-radius:10px;background:#17243a;color:#eaf3ff;font-size:13px;font-weight:650;letter-spacing:.01em;box-shadow:inset 0 1px 0 #ffffff0a;transition:background .16s ease,border-color .16s ease,box-shadow .16s ease,transform .16s ease;}
+.btn:hover{background:#20324e;border-color:#6484b7;box-shadow:0 0 0 2px #55bde51a,0 5px 18px #0003;}
+.btn:active{transform:translateY(1px) scale(.985);background:#263b5c;}
+.btn:focus-visible,.nav button:focus-visible,.mobileNav button:focus-visible,.mapcell:focus-visible{outline:2px solid #63d9ff;outline-offset:3px;}
+.btn.primary{background:linear-gradient(135deg,#237db5,#2760bd);border:1px solid #53baf0;color:#fff;box-shadow:0 0 0 1px #42c8ff20,0 5px 18px #167ac044,inset 0 1px 0 #ffffff30;font-weight:750;}
+.btn.primary:hover{background:linear-gradient(135deg,#2996d5,#3477dc);border-color:#8be3ff;box-shadow:0 0 0 3px #43caff24,0 7px 22px #167ac066;}
+.btn.ghost{background:transparent;border-color:#34445f;color:#b9c9df;box-shadow:none;}
+.btn.ghost:hover{background:#172a42;border-color:#4d789d;color:#e8f7ff;}
+.btn.danger{background:#291b29;border-color:#593449;color:#ffb4c3;}
+.btn.danger:hover{background:#432333;border-color:#a44d6b;color:#ffdce4;}
+.btn.sm{min-height:34px;padding:7px 11px;font-size:12px;border-radius:8px;}
+.btn:disabled,button:disabled{opacity:.42;cursor:not-allowed;transform:none;box-shadow:none;}
+.nav button{min-height:42px;border-radius:10px;transition:background .16s ease,border-color .16s ease,color .16s ease;}
+.nav button.active{background:linear-gradient(90deg,#15334a,#17243a);border-color:#28658a;box-shadow:inset 3px 0 #4bd4ff,0 0 16px #22a8e51a;color:#effaff;}
+.mobileNav button{flex:1;min-height:54px;align-content:center;border-radius:10px;padding:5px 3px;font-weight:650;line-height:1.15;}
+.mobileNav button span{line-height:1.2;font-size:19px;}
+.mobileNav button.active{background:#142c40;color:#6fe0ff;box-shadow:inset 0 0 0 1px #2c7799,0 0 14px #22b8ed1c;}
+.mobileNav button:active{background:#1b3c53;}
+.mapcell{min-width:0;min-height:0;cursor:pointer;transition:background .12s,border-color .12s,transform .12s;}
+.mapcell:hover{background:#172c40;border-color:#54bfe9;}
+.toolbar .btn{flex:0 0 auto;}
+.modalactions .btn{min-width:104px;}
+@media(max-width:540px){
+ .btn{min-height:42px;padding:10px 13px;font-size:12px;}
+ .btn.sm{min-height:36px;padding:8px 10px;}
+ .topright{gap:6px;flex-wrap:wrap;justify-content:flex-end;}
+ .topright .btn{min-height:38px;padding:8px 10px;font-size:11px;}
+ .toolbar{gap:7px;}
+ .toolbar .btn{flex:1 1 auto;}
+ .modalactions{display:grid;grid-template-columns:1fr 1fr;}
+ .modalactions .btn{width:100%;min-width:0;}
+ .mobileNav{gap:3px;padding-left:4px;padding-right:4px;}
+ .mobileNav button{font-size:9px;min-width:0;}
+}
+@media(prefers-reduced-motion:reduce){.btn,.nav button,.mobileNav button,.mapcell{transition:none;}}
+</style>
